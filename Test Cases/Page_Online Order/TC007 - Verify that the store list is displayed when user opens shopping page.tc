@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC007 - Verify that the store list is displayed when user opens shopping page</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>618c239d-e2de-4fe7-ac47-af7cc28f7674</testCaseGuid>
+</TestCaseEntity>

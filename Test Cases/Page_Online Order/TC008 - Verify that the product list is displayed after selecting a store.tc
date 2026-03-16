@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC008 - Verify that the product list is displayed after selecting a store</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>033b283d-5172-4b62-a15e-220145a63470</testCaseGuid>
+</TestCaseEntity>

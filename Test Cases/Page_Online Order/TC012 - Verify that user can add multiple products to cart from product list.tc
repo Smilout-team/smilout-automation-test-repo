@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC012 - Verify that user can add multiple products to cart from product list</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2c8ddea-15ea-4ca0-8e55-4e2437a8993f</testCaseGuid>
+</TestCaseEntity>
