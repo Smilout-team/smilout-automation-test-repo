@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC013 - Verify that validation messages are shown below each field when submitting empty form</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bc3bce02-3350-4d4d-8755-52a798d59449</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0019 - Verify that system shows error when phone number already exists</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>249c91c9-760c-436c-8362-5364a7d8edc3</testCaseGuid>
+</TestCaseEntity>

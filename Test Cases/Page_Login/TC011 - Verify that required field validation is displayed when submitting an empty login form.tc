@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC011 - Verify that required field validation is displayed when submitting an empty login form</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2f561be-0d6e-4d80-ab54-53001be64938</testCaseGuid>
+</TestCaseEntity>

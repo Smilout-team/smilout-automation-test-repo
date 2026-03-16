@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC014 - Verify that error message is shown for invalid email format</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>374dd52b-f3cc-4aa7-a05b-4c0a4f62ae6d</testCaseGuid>
+</TestCaseEntity>

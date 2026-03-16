@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC018 - Verify that system shows error when email already exists</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5270ceac-8a8c-4b51-8afc-db8e83afd311</testCaseGuid>
+</TestCaseEntity>
